@@ -1,0 +1,19 @@
+Dataset,Method,Condition,Runs,Pairs,Hit rate (per module),Chance-corrected,Hit rate (global ranking)
+CM1,XGB+SHAP,Model seed varies (training data fixed),10,45,0.841 ± 0.024,0.782,0.880 ± 0.072
+CM1,XGB+SHAP,Training data varies (model seed fixed),30,435,0.656 ± 0.053,0.529,0.699 ± 0.095
+CM1,XGB+SHAP,Training data and model seed vary,30,435,0.661 ± 0.055,0.535,0.717 ± 0.097
+CM1,XGB+LIME,Model seed varies (training data fixed),10,45,0.852 ± 0.028,0.798,0.916 ± 0.036
+CM1,XGB+LIME,Training data varies (model seed fixed),30,435,0.641 ± 0.058,0.508,0.679 ± 0.096
+CM1,XGB+LIME,Training data and model seed vary,30,435,0.645 ± 0.062,0.513,0.689 ± 0.098
+JM1,XGB+SHAP,Model seed varies (training data fixed),10,45,0.718 ± 0.013,0.461,0.867 ± 0.067
+JM1,XGB+SHAP,Training data varies (model seed fixed),30,435,0.642 ± 0.015,0.317,0.859 ± 0.077
+JM1,XGB+SHAP,Training data and model seed vary,30,435,0.642 ± 0.014,0.317,0.852 ± 0.073
+JM1,XGB+LIME,Model seed varies (training data fixed),10,45,0.785 ± 0.031,0.589,0.844 ± 0.065
+JM1,XGB+LIME,Training data varies (model seed fixed),30,435,0.684 ± 0.033,0.397,0.730 ± 0.105
+JM1,XGB+LIME,Training data and model seed vary,30,435,0.674 ± 0.038,0.379,0.715 ± 0.099
+PC1,XGB+SHAP,Model seed varies (training data fixed),10,45,0.859 ± 0.019,0.806,0.887 ± 0.054
+PC1,XGB+SHAP,Training data varies (model seed fixed),30,435,0.690 ± 0.049,0.575,0.736 ± 0.096
+PC1,XGB+SHAP,Training data and model seed vary,30,435,0.679 ± 0.048,0.561,0.726 ± 0.105
+PC1,XGB+LIME,Model seed varies (training data fixed),10,45,0.883 ± 0.021,0.839,0.918 ± 0.048
+PC1,XGB+LIME,Training data varies (model seed fixed),30,435,0.696 ± 0.051,0.584,0.736 ± 0.100
+PC1,XGB+LIME,Training data and model seed vary,30,435,0.691 ± 0.049,0.576,0.764 ± 0.102

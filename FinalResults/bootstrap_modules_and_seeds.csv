@@ -1,0 +1,7 @@
+Dataset,Resampling,SHAP - LIME,95% CI,90% CI,Interval excludes 0,Equivalent within +-0.10
+CM1,modules only (seeds fixed),0.065,"[0.051, 0.080]","[0.053, 0.078]",True,True
+CM1,modules and seeds (two-way),0.065,"[0.037, 0.092]","[0.041, 0.087]",True,True
+JM1,modules only (seeds fixed),-0.03,"[-0.042, -0.018]","[-0.040, -0.020]",True,True
+JM1,modules and seeds (two-way),-0.03,"[-0.050, -0.009]","[-0.047, -0.013]",True,True
+PC1,modules only (seeds fixed),0.003,"[-0.008, 0.015]","[-0.006, 0.013]",False,True
+PC1,modules and seeds (two-way),0.003,"[-0.013, 0.020]","[-0.010, 0.017]",False,True

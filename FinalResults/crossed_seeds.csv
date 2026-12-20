@@ -1,0 +1,13 @@
+Dataset,Condition,Hit rate,Chance-corrected
+CM1,SHAP: model seed varies,0.840 ± 0.019,0.781
+CM1,"LIME: model seed varies, LIME seed fixed",0.838 ± 0.035,0.778
+CM1,"LIME: LIME seed varies, model fixed",0.894 ± 0.006,0.855
+CM1,LIME: both vary (main run),0.775 ± 0.033,0.692
+JM1,SHAP: model seed varies,0.698 ± 0.011,0.424
+JM1,"LIME: model seed varies, LIME seed fixed",0.752 ± 0.029,0.526
+JM1,"LIME: LIME seed varies, model fixed",0.879 ± 0.006,0.769
+JM1,LIME: both vary (main run),0.728 ± 0.028,0.482
+PC1,SHAP: model seed varies,0.850 ± 0.015,0.794
+PC1,"LIME: model seed varies, LIME seed fixed",0.884 ± 0.016,0.841
+PC1,"LIME: LIME seed varies, model fixed",0.896 ± 0.005,0.858
+PC1,LIME: both vary (main run),0.847 ± 0.015,0.79
