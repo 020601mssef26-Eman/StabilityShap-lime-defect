@@ -4,7 +4,7 @@ Code and results for the paper "Evaluating the Stability of SHAP and LIME Explan
 
 ## What this repository contains
 - `UpdatedFinalSDP_stability_and_datasplit_SHAP_andLime_R8.ipynb`: the full analysis notebook (all experiments in the paper).
-- `Finalresults/`: result tables (CSV), figures and saved explanations used for every table and figure in the paper.
+- `FinalResults/`: result tables (CSV), figures and saved explanations used for every table and figure in the paper.
 - `requirements.txt`: Python libraries and versions.
 
 ## Data
